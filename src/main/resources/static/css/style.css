@@ -1,0 +1,233 @@
+/* ================== GENERAL ================== */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #1f2937;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+
+/* ================== NAVBAR ================== */
+.navbar {
+    background-color: #1e3a8a; /* deep blue */
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+.navbar .logo {
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 20px;
+    font-size: 16px;
+    padding: 6px 12px;
+    border-radius: 4px;
+    transition: background 0.3s;
+}
+
+.navbar nav a:hover {
+    background-color: #3b82f6; /* lighter blue hover */
+}
+
+/* ================== HERO / HOME PAGE ================== */
+.hero {
+    height: 85vh;
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+        url("/images/books-bg.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    position: relative;
+}
+
+
+.hero::after {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.5); /* dark overlay for readability */
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    margin-bottom: 20px;
+    color: #fffbf0;
+    text-shadow: 2px 2px 6px rgba(0,0,0,0.4);
+}
+
+.hero-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #fefefe;
+}
+
+.hero-btn {
+    background-color: #facc15; /* bright yellow button */
+    color: #1e293b;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 8px;
+    font-size: 18px;
+    box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+    transition: all 0.3s;
+}
+
+.hero-btn:hover {
+    background-color: #eab308;
+    transform: translateY(-2px);
+}
+
+/* ================== CONTAINERS ================== */
+.container {
+    padding: 40px 60px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ================== TABLE / MANAGE BOOKS ================== */
+.book-table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+.book-table th, .book-table td {
+    padding: 15px;
+    text-align: left;
+}
+
+.book-table th {
+    background-color: #2563eb; /* medium blue */
+    color: white;
+    font-size: 16px;
+}
+
+.book-table tr:nth-child(even) {
+    background-color: #f3f4f6;
+}
+
+.book-table tr:hover {
+    background-color: #e0f2fe; /* light blue hover */
+}
+
+/* BUTTONS */
+.edit-btn {
+    background-color: #10b981; /* green */
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.delete-btn {
+    background-color: #ef4444; /* red */
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    margin-left: 8px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: all 0.3s;
+}
+
+.edit-btn:hover {
+    background-color: #059669;
+    transform: translateY(-2px);
+}
+
+.delete-btn:hover {
+    background-color: #dc2626;
+    transform: translateY(-2px);
+}
+
+/* ================== FORM / ADD BOOK ================== */
+.form-container {
+    background-color: #ffffff;
+    padding: 40px;
+    max-width: 500px;
+    margin: 50px auto;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.form-container h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #1e3a8a;
+}
+
+.form-container label {
+    display: block;
+    margin-top: 15px;
+    font-weight: 600;
+}
+
+.form-container input {
+    width: 100%;
+    padding: 12px;
+    margin-top: 6px;
+    border-radius: 8px;
+    border: 1px solid #cbd5e1;
+    transition: all 0.3s;
+}
+
+.form-container input:focus {
+    outline: none;
+    border-color: #2563eb;
+    box-shadow: 0 0 5px #2563eb;
+}
+
+.submit-btn {
+    margin-top: 25px;
+    width: 100%;
+    background-color: #2563eb;
+    color: white;
+    padding: 14px;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    transition: all 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #1e40af;
+    transform: translateY(-2px);
+}
+
+
